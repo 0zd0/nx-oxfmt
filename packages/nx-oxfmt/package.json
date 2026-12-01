@@ -1,6 +1,7 @@
 {
     "name": "@0zd0/nx-oxfmt",
     "version": "0.0.1",
+    "description": "Deprecated: not needed anymore. Run oxfmt from the workspace root instead (nested .oxfmtrc.json files are supported).",
     "main": "./src/index.js",
     "types": "./src/index.d.ts",
     "dependencies": {

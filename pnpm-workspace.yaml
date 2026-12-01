@@ -4,3 +4,10 @@ allowBuilds:
   '@swc/core': true
   nx: true
   unrs-resolver: true
+supportedArchitectures:
+  os:
+    - linux
+    - current
+  cpu:
+    - x64
+    - arm64

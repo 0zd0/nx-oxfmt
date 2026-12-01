@@ -47,18 +47,6 @@
     "nx": {
         "includedScripts": []
     },
-    "pnpm": {
-        "supportedArchitectures": {
-            "os": [
-                "linux",
-                "current"
-            ],
-            "cpu": [
-                "x64",
-                "arm64"
-            ]
-        }
-    },
     "workspaces": [
         "packages/*"
     ],
