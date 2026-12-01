@@ -1,5 +1,48 @@
 # nx-oxfmt
 
+> [!WARNING]
+> **Deprecated and archived.** This plugin is no longer maintained and is not needed.
+>
+> `oxfmt` is fast enough to format the whole workspace in a single run, and it resolves nested
+> `.oxfmtrc.json` files on its own (each file uses the nearest config, like Prettier).
+> Running it through Nx does not require a plugin — see [Using oxfmt in Nx without a plugin](#using-oxfmt-in-nx-without-a-plugin).
+> For linting, use the official [`@nx/oxlint`](https://nx.dev/docs/technologies/oxlint/introduction) plugin.
+
+## Using oxfmt in Nx without a plugin
+
+Install `oxfmt` at the workspace root:
+
+```bash
+pnpm add -D oxfmt
+```
+
+Add scripts to the root `package.json`:
+
+```json
+{
+    "scripts": {
+        "fmt": "oxfmt",
+        "fmt:check": "oxfmt --check"
+    }
+}
+```
+
+Nx infers targets from `package.json` scripts, so you can run:
+
+```bash
+nx fmt
+nx fmt:check
+```
+
+The target is called `fmt` because `nx format` is a built-in Nx command that uses Prettier.
+
+Per-package settings work out of the box: put a `.oxfmtrc.json` in any package directory and it
+overrides the root config for files inside that package.
+
+---
+
+## Legacy documentation
+
 An Nx plugin for [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) - the high-performance JavaScript/TypeScript formatter.
 
 ## Install
