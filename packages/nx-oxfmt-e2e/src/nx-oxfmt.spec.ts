@@ -30,7 +30,7 @@ const ensureCustomProject = async () => {
     mkdirSync(parentDir, { recursive: true })
 
     runCommand(
-        `npx create-nx-workspace@latest proj --preset=apps --nxCloud=skip --no-interactive`,
+        `npx create-nx-workspace@22.4.4 proj --preset=apps --nxCloud=skip --no-interactive`,
         { cwd: parentDir },
     )
 

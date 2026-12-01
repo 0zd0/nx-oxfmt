@@ -1,9 +1,9 @@
 packages:
     - 'packages/*'
-allowBuilds:
-  '@swc/core': true
-  nx: true
-  unrs-resolver: true
+onlyBuiltDependencies:
+  - '@swc/core'
+  - nx
+  - unrs-resolver
 supportedArchitectures:
   os:
     - linux
